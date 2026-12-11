@@ -1,0 +1,27 @@
+[project]
+name = "orderagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.167.0",
+    "langchain>=1.6.0",
+    "langchain-huggingface>=1.3.0",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.8",
+    "pymilvus>=3.0.4",
+    "pymysql>=1.2.4",
+    "python-dotenv>=1.2.4",
+    "redis>=8.2.0",
+    "sentence-transformers>=6.3.0",
+    "sqlalchemy>=2.1.10",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+orderagent = "orderagent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
